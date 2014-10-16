@@ -2,26 +2,24 @@
 
   Maven is the most common project type for our projects. The directory layout looks like this:
 
-     example/
-     ├── pom.xml
-     ├── README.md
-     ├── settings.xml
-     └── example-module
-         ├── pom.xml
-         ├── README.md
-         └── src
-             ├── main
-             │   └── java
-             │       └── com
-             │           └── argyledata
-             │               └── example
-             │                   └── Example.java
-             └── test
-                 └── java
-                     └── com
-                         └── argyledata
-                             └── example
-                                 └── ExampleTest.java
+    example/
+    ├── pom.xml
+    ├── settings.xml
+    └── example-module
+        ├── pom.xml
+        └── src
+            ├── main
+            │   └── java
+            │       └── com
+            │           └── argyledata
+            │               └── example
+            │                   └── Example.java
+            └── test
+                └── java
+                    └── com
+                        └── argyledata
+                            └── example
+                                └── ExampleTest.java
 
 ### The Parent POM File ###
 
