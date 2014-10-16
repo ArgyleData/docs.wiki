@@ -34,11 +34,11 @@ Each commit also has an associated message. That message should pertain to a sin
 
 Branches are a subset of the total collection of commits. Branches have an anchor point from when it was created. It then collects a list of commits that occur from the anchor point. All git repositories start with an initial branch called `master`.
 
-    MASTER:   A -> B -> C
+    MASTER:   A -> B -> C  #Arrows represent transition, and not the pointer
 
 We can create a new branch with the command `git branch example`
 
-    master:   A ─> B ─> C
+    master:   A ─> B ─> C  #Arrows represent transition, and not the pointer
     example:       └──> D
 
 We can also switch which branch we are currently using with the command `git checkout example`
