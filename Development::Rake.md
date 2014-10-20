@@ -17,6 +17,6 @@ It is suggested to make a few common tasks,
 
 **clean_all**: should clean up all the files in clean, and also clean up the prep files.
 
-**test**: (optional) its not always easy to test these projects or rake files; however there are tools to check source code (i.e., _puppet-lint_ to check puppet rules) and such tools should be called here along with any other methods to test project.
+**test**: (optional) its not always easy to test these projects or rake files; however there are tools to check source code (i.e., _puppet-lint_ to check puppet rules) and such tools should be called here along with any other methods to test the project.
 
 Documentation should be included in the project describing how to perform all these steps.
