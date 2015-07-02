@@ -38,3 +38,4 @@ Ubuntu systems
 * Java 1.6+ 
 * Boost C++ Libraries
 * Python / Anaconda
+* Julia 0.3.6
