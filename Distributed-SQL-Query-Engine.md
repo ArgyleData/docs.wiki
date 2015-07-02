@@ -58,3 +58,23 @@ CREATE TABLE uservisits_subset AS select cf:visitdate as user:visitdate:rowkey, 
 As you can see we select columns visitdate, countrycode and searchword, all belonging to the same column family cf  from uservisits table and store them respectively as user:visitdate, user:countrycode and user:searchword in the resulting uservisits_subset table. We set visitdate as the user:rowkey of the new table. In this case we do not need to directly specify :hashsize_1 after the uservisit_subset table name to signify that we use a single rowkey. It is a default hash size. We shard index columns user:countrycode and user:searchword.
 
 We can then query uservisits_subset like any other table. Note that we always need to specifically select columns that form resulting table. It is a good practice to avoid using 'select *' when creating a new table. Instead, it is better to list the columns explicitly. Special fields such as id and timestamp should not be included in the select query used as a part of create table statement.
+
+# Presto REST API
+Presto uses REST for all communication within a Presto installation. JSON-based REST services facilitate communication between the client and the Presto coordinator as well as for communicate between a Presto coordinator and multiple Presto workers. 
+
+## REST API Overview
+
+In Presto, everything is exposed as a REST API in Presto and HTTP is the method by which all component communicate with each other.
+
+The Presto REST API contains several, high-level resources that correspond to the components of a Presto installation.
+
+## Execute Resource
+
+The execute resource is what the client sends queries to. It is available at the path /v1/execute, and accepts a query as a POST and returns JSON.
+
+## Query Resource
+
+The query resource takes a SQL query. It is available at the path /v1/query and accepts several HTTP methods.
+Node Resource
+
+The node resource returns information about worker nodes in a Presto installation. It is available at the path /v1/node.
