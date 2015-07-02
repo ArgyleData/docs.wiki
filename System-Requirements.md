@@ -6,6 +6,8 @@
 
 **Storage** - DataNodes with 8 or more 2TD disks each
 
+**Network IF** Bonded Gigabit Ethernet or 10Gigabit Ethernet
+
 ### Operating Systems 
 
 Red Hat-compatible systems
