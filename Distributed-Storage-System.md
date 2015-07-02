@@ -48,7 +48,7 @@ Accumulo is written in Java and provides a Java client library. Clients in other
 can communicate with Accumulo via the provided Thrift Proxy. All clients use three
 basic classes to communicate with Accumulo.
 
-## **BatchWriter**
+##BatchWriter
 
 All new inserts, updates, and deletes are packaged up into Mutations and given to
 a BatchWriter. A Mutation is a set of changes to a single row. Each BatchWriter
