@@ -42,6 +42,35 @@ Accumulo provides a richer data model than simple key-value stores, but is not a
 
 All elements of the Key and the Value are represented as byte arrays except for Timestamp, which is a Long. Accumulo sorts keys by element and lexicographically in ascending order. Timestamps are sorted in descending order so that later versions of the same Key appear first in a sequential scan. Tables consist of a set of sorted key-value pairs.
 
+****Read and Write API
+Accumulo is written in Java and provides a Java client library. Clients in other languages
+can communicate with Accumulo via the provided Thrift Proxy. All clients use three
+basic classes to communicate with Accumulo.
+****BatchWriter
+All new inserts, updates, and deletes are packaged up into Mutations and given to
+a BatchWriter. A Mutation is a set of changes to a single row. Each BatchWriter
+sends Mutations to a single table. The BatchWriter knows how the table is split into
+tablets and which servers the tablets are assigned to. Using this information, the
+BatchWriter efficiently groups Mutations into batches to increase write throughput.
+The BatchWriter is multi-threaded and the tradeoff between latency and throughput
+can be tuned.
+****Scanner
+Key-Value pairs are read out of a table using a Scanner. A Scanner may start at the
+beginning of a table or at a particular key, and may stop at the end of the table or a
+given key. After seeking to the initial key, Scanners proceed to read out key-value
+pairs sequentially in key-order until reaching the end of the table or the specified
+ending key. Scanners can be configured to read only certain columns. Additional
+configuration for a Scanner can be made to apply specific Iterators, or specific options
+to Iterators, to alter the set of key-value pairs returned from a particular Scanner.
+****BatchScanner
+When multiple ranges of keys are to be read from a table, a BatchScanner can be
+used to read the key-value pairs for the ranges using multiple threads. The ranges
+are grouped by Tablet Server to maximize the efficiency of communication between
+threads and Tablet Servers. This can be useful for applications whose design requires
+many individual scans to answer a single question. In particular, tables designed
+for working with time series, secondary indices, and complex text search can all
+benefit from using BatchScanners.
+
 ### Writeahead Log / Recovery
 
 Accumulo processes each write to a set of log files. By default these are found under <code>$ACCUMULO/logs/</code>. In the event of TabletServer failure or error on shutting Accumulo down, some mutations may not have been minor compacted to HDFS properly. In this case, Accumulo will automatically reapply such mutations from the write-ahead log either when the tablets from the failed server are reassigned by the Master (in the case of a single TabletServer failure) or the next time Accumulo starts (in the event of failure during shutdown).
