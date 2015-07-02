@@ -30,7 +30,6 @@ Ubuntu systems
 * YARN + MapReduce2  2.6.0
 * ZooKeeper 3.4.6
 * Accumulo 1.6.1
-
 * CDH 5.1.1
 * Hortonworks HDP 2.2
 
