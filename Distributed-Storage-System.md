@@ -42,13 +42,14 @@ Accumulo provides a richer data model than simple key-value stores, but is not a
 
 All elements of the Key and the Value are represented as byte arrays except for Timestamp, which is a Long. Accumulo sorts keys by element and lexicographically in ascending order. Timestamps are sorted in descending order so that later versions of the same Key appear first in a sequential scan. Tables consist of a set of sorted key-value pairs.
 
-Read and Write API
+**Read and Write API**
 
 Accumulo is written in Java and provides a Java client library. Clients in other languages
 can communicate with Accumulo via the provided Thrift Proxy. All clients use three
 basic classes to communicate with Accumulo.
 
-BatchWriter
+**BatchWriter**
+
 All new inserts, updates, and deletes are packaged up into Mutations and given to
 a BatchWriter. A Mutation is a set of changes to a single row. Each BatchWriter
 sends Mutations to a single table. The BatchWriter knows how the table is split into
@@ -57,7 +58,8 @@ BatchWriter efficiently groups Mutations into batches to increase write throughp
 The BatchWriter is multi-threaded and the tradeoff between latency and throughput
 can be tuned.
 
-Scanner
+**Scanner**
+
 Key-Value pairs are read out of a table using a Scanner. A Scanner may start at the
 beginning of a table or at a particular key, and may stop at the end of the table or a
 given key. After seeking to the initial key, Scanners proceed to read out key-value
@@ -66,7 +68,8 @@ ending key. Scanners can be configured to read only certain columns. Additional
 configuration for a Scanner can be made to apply specific Iterators, or specific options
 to Iterators, to alter the set of key-value pairs returned from a particular Scanner.
 
-BatchScanner
+**BatchScanner**
+
 When multiple ranges of keys are to be read from a table, a BatchScanner can be
 used to read the key-value pairs for the ranges using multiple threads. The ranges
 are grouped by Tablet Server to maximize the efficiency of communication between
