@@ -21,10 +21,18 @@ Ubuntu systems
 * Ubuntu 12.04 (Precise Pangolin), 64-bit
 
 ### Hadoop Versions
+* Flume 1.5.2
+* Ganglia 3.5.0
+* HDFS 2.6.0
+* Nagios 3.5.0
+* Presto 0.80
+* Tez 0.5.2
+* YARN + MapReduce2  2.6.0
+* ZooKeeper 3.4.6
+* Accumulo 1.6.1
 
-* Accumulo 1.6+
-* CDH 4+
-* Hortonworks 1.2+
+* CDH 5.1.1
+* Hortonworks HDP 2.2
 
 ### Other
 
