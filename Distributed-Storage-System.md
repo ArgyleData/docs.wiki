@@ -42,7 +42,7 @@ Accumulo provides a richer data model than simple key-value stores, but is not a
 
 All elements of the Key and the Value are represented as byte arrays except for Timestamp, which is a Long. Accumulo sorts keys by element and lexicographically in ascending order. Timestamps are sorted in descending order so that later versions of the same Key appear first in a sequential scan. Tables consist of a set of sorted key-value pairs.
 
-**Read and Write API**
+**Accumulo Read and Write API**
 
 Accumulo is written in Java and provides a Java client library. Clients in other languages
 can communicate with Accumulo via the provided Thrift Proxy. All clients use three
