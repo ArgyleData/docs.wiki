@@ -13,10 +13,11 @@ Git - a modern Source Control System. Here are features of Git that are importan
 ### Local and remote repositories
 
 A local repository can be created in any directory. This is a feature of git which is highly overlooked. Once somebody needs to edit text documents and keep history, a local git repository can be created by a simple command
-
 ```
 git init
 ```
+Once a repository is created it can be used to save and commit changes. The whole history is maintained locally and any previous version can be retrieved. First - use following command to see all commits:
+``` git log```
 
 ## Proposed structure of Java project
 
