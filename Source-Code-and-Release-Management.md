@@ -9,25 +9,17 @@ Git - a modern Source Control System. Here are features of Git that are importan
 * A branch is a sequence of commits. The primary branch (called **master**) is created automatically
 * Every new branch is just a new commit. When a branch B is created as a subbranch of A, it is just a new commit. At the time the branch is created, we have 2 different points to the identical code base. However commits for branch A and commits for branch B will have different predecessors, and development in different branches would be maintained simultaneously.
 * Size of repository depends on number of commits, not on number of branches. Each branch is a trivial commit without source changes.
+* When a project is supposed to be used as a starting point of another project, it can be forked. Fork creates a separate repository. 
 
 ### Local and remote repositories
-
-A local repository can be created in any directory. This is a feature of git which is highly overlooked. Once somebody needs to edit text documents and keep history, a local git repository can be created by a simple command
-```
-git init
-```
-Once a repository is created it can be used to save and commit changes. The whole history is maintained locally and any previous version can be retrieved. First - use following command to see all commits:
-``` 
-git log
-```
-
-Once the list of commits is specified one can revert to any previous commit by using command
-```
-git checkout <commit-token>
-```
-
+TBD
 
 ## Proposed structure of Java project
+There are at least two dimensions upon which we could divide a project into branches.
+### Snapshot/Release dimensions
+A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
+
+A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
 
 ## Proposed structure of non-Java project
 
