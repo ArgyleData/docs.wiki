@@ -9,9 +9,14 @@ Git - a modern Source Control System. Here are features of Git that are importan
 * A branch is a sequence of commits. The primary branch (called **master**) is created automatically
 * Every new branch is just a new commit. When a branch B is created as a subbranch of A, it is just a new commit. At the time the branch is created, we have 2 different points to the identical code base. However commits for branch A and commits for branch B will have different predecessors, and development in different branches would be maintained simultaneously.
 * Size of repository depends on number of commits, not on number of branches. Each branch is a trivial commit without source changes.
-* A local repository is a full copy of the remote repository that may differ in certain commits.
 
-### Remote and local repositories
+### Local and remote repositories
+
+A local repository can be created in any directory. This is a feature of git which is highly overlooked. Once somebody needs to edit text documents and keep history, a local git repository can be created by a simple command
+
+'''
+git itit
+'''
 
 ## Proposed structure of Java project
 
