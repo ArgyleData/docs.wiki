@@ -17,7 +17,15 @@ A local repository can be created in any directory. This is a feature of git whi
 git init
 ```
 Once a repository is created it can be used to save and commit changes. The whole history is maintained locally and any previous version can be retrieved. First - use following command to see all commits:
-``` git log```
+``` 
+git log
+```
+
+Once the list of commits is specified one can revert to any previous commit by using command
+```
+git checkout <commit-token>
+```
+
 
 ## Proposed structure of Java project
 
