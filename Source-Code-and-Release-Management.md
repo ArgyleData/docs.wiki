@@ -60,21 +60,16 @@ At least daily. To do that use a sequence of commands (here we synchronize devel
   git merge master           # merge with parent
 ```
 
+There is a chance that merge fails - normally when changes made to **develop** conflict with changes made independently to **master**. In such case **develop** branch needs to be fixed. A rule of thumb is - take off (logically) changes from **develop** and re-apply them anew on the updated version of **master**.
+
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
 
 1. **develop** branch is used to deliver results to QA (``` master --> develop ```)
+* developers check in their code to **develop** branch
+* once a development cycle is 
 
-xxx
-
-1. there is a branch between master and develop ( ``` master --> stable --> develop ```)
-
-xxx
-
-* * developers check in their code to **develop** branch
-* * once a development cycle is 
-* * developers check in their code to **develop** branch
-
-There is a chance that merge fails - normally when changes made to **develop** conflict with changes made independently to **master**. In such case **develop** branch needs to be fixed. A rule of thumb is - take off (logically) changes from **develop** and re-apply them anew on the updated version of **master**.
+2. there is a branch between master and develop ( ``` master --> stable --> develop ```)
+* developers check in their code to **develop** branch
 
 ## Proposed structure of non-Java project
 
