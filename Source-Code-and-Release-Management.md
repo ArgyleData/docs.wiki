@@ -50,13 +50,28 @@ An ultimate purpose of any branch to get merged into a parent branch. And while 
 * The parent branch has another sub-branch which got merged into parent branch
 * The parent branch undergoes some hotfixes because of production mishaps
 
-Therefore it is highly recommended to synchronize a branch with a parent branch often. At least daily. To do that use a sequence of commands (here we synchronize develop with master):
+Therefore **RULE 1:** Synchronize a branch with a parent branch often. 
+
+At least daily. To do that use a sequence of commands (here we synchronize develop with master):
 ```
   git checkout master        # switch to parent branch
   git pull                   # get latest changes from remote repository
   git checkout develop       # switch back to development branch
   git merge master           # merge with parent
 ```
+
+**RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
+* **develop** branch is used to deliver results to QA. With this scenario:
+```
+   master --> develop
+```
+** developers check in their code to **develop** branch
+** once a development cycle is 
+* there is an intermediate branch between master and develop (often called **stable**)
+```
+   master --> stable --> develop
+```
+
 
 There is a chance that merge fails - normally when changes made to **develop** conflict with changes made independently to **master**. In such case **develop** branch needs to be fixed. A rule of thumb is - take off (logically) changes from **develop** and re-apply them anew on the updated version of **master**.
 
