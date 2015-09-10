@@ -59,4 +59,30 @@ Commands ``` add ```, ``` rm ```, give additional control over the changes to be
 git commit -m "comment - what exactly is contained in this commit"
 ```
 
+A commit is an entity with an opaque name that represents a certain change to the codebase. The following command shows commits within a branch:
+```
+git log
+```
+
+Here is a sample of the output of ```git log``` command:
+```
+commit d14efe84eae073d447efa337307a797e3f52a74c
+Author: irvingrabin <irving.rabin@argyledata.com>
+Date:   Wed Sep 9 11:52:09 2015 -0700
+
+    changing abc.txt in develop
+
+commit 0c3036c3cbfd920000deed3ad9fd5f8521460474
+Author: irvingrabin <irving.rabin@argyledata.com>
+Date:   Wed Sep 9 11:45:38 2015 -0700
+
+    fixing abc.txt
+
+commit 06c264654f289cce6187fbbabfaf7b6f88e6b215
+Author: irvingrabin <irving.rabin@argyledata.com>
+Date:   Wed Sep 9 11:44:21 2015 -0700
+
+    Adding first file
+```
+
 
