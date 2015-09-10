@@ -1,10 +1,5 @@
 # Source Code and Release Management
 
-1. asdf
-* 1. asdf
-* 1. asdf
-1. asdf
-
 ## General Git Principles
 
 Git - a modern Source Control System. Here are features of Git that are important to understand for the purpose of this article.
@@ -70,10 +65,14 @@ There is a chance that merge fails - normally when changes made to **develop** c
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
 
 1. **develop** branch is used to deliver results to QA (``` master --> develop ```)
+
+In such scenario:
 * developers check in their code to **develop** branch
 * once a development cycle is 
 
 2. there is a branch between master and develop ( ``` master --> stable --> develop ```)
+
+In such scenario:
 * developers check in their code to **develop** branch
 
 ## Proposed structure of non-Java project
