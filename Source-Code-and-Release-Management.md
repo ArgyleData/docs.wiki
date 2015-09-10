@@ -61,10 +61,13 @@ At least daily. To do that use a sequence of commands (here we synchronize devel
 ```
 
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
-* **develop** branch is used to deliver results to QA (``` master --> develop ```)
+
+1. **develop** branch is used to deliver results to QA (``` master --> develop ```)
+1. there is an intermediate branch between master and develop, let's call it **stable** ``` master --> stable --> develop ```
+
+
 * * developers check in their code to **develop** branch
 * * once a development cycle is 
-* there is an intermediate branch between master and develop, let's call it **stable** ``` master --> stable --> develop ```
 * * developers check in their code to **develop** branch
 
 There is a chance that merge fails - normally when changes made to **develop** conflict with changes made independently to **master**. In such case **develop** branch needs to be fixed. A rule of thumb is - take off (logically) changes from **develop** and re-apply them anew on the updated version of **master**.
