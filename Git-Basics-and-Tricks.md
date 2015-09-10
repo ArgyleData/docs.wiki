@@ -26,3 +26,9 @@ git init
 effectively create all necessary structures in the working directory, and all changes in the directory and subdirectory will be immediately traced.
 
 A remote repository is created on Github. Normally developers do not deal with creation of remote repositories, so this process we will not discuss here. 
+
+Normally a developer just clones a remote repository into a local repository, then works mostly in local repository, and periodically pushing the changes back to the remote repository. Here is a sample of cloning command:
+```
+git clone git@github.com:ArgyleData/extract.git
+```
+This is a command to clone Extractor code into a local repository.
