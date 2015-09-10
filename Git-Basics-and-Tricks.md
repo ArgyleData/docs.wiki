@@ -3,12 +3,20 @@
 Git - a modern Source Control System. Here are features of Git that are important to understand for the purpose of this article.
 * Git repository contains all the code of the project including all its history
 * Git is a graph where nodes are commit points.
-* Every commit point (except for original Genesys) has its parent point
+* Every commit point (except for original genesis) has its parent point
 * A branch is a sequence of commits. The primary branch (called **master**) is created automatically
 * Every new branch is just a new commit. When a branch B is created as a subbranch of A, it is just a new commit. At the time the branch is created, we have 2 different points to the identical code base. However commits for branch A and commits for branch B will have different predecessors, and development in different branches would be maintained simultaneously.
 * Size of repository depends on number of commits, not on number of branches. Each branch is a trivial commit without source changes.
 * When a project is supposed to be used as a starting point of another project, it can be forked. Fork creates a separate repository. 
 
+## Setting up local git environment
+
+To use a git on local machine one needs to install Git. Once Git is installed, there are quite a few things that help make Git experience reliable and convenient. 
+
+For Git on Mac OS please follow the link [https://gist.github.com/trey/2722934](https://gist.github.com/trey/2722934).
+
 ### Local and remote repositories
 
 A local Git environment can be created in any directory. A command ``` git init ``` effectively create all necessary structures in the working directory, and all changes in the directory and subdirectory will be immediately traced.
+
+A remote repository is created on Github. Normally developers do not deal with creation of remote repositories, so this process we will not discuss here. 
