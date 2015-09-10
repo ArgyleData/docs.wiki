@@ -85,7 +85,14 @@ Date:   Wed Sep 9 11:44:21 2015 -0700
     Adding first file
 ```
 
-Each commit belongs to a certain branch (originally master). Creation of a branch is just a special kind of commit. It also has its opaque id, which originally points to exactly the same code base but with different branch name. Each branch has so called HEAD, the latest commit on the branch. From now on a following command
+Each commit belongs to a certain branch (originally master). Creation of a branch is just a special kind of commit. It also has its opaque id, which originally points to exactly the same code base but with different branch name.
+
+To create a new branch use a command
+```
+git checkout -b <branch>
+```
+
+Each branch has so called HEAD, the latest commit on the branch. From now on a following command
 ```
 git checkout <branch>
 ```
@@ -93,3 +100,6 @@ will switch to the HEAD of different branch. Each branch is (logically) a sequen
 
 NOTE. There is a misconception that cloning a repository with multiple branches would involve storing multiple copies of the codebase. Actually we store commits only, and since creation of the branch is just another commit, the size of the repository reflects only amount of changes made by developers regardless of what branches they were working in. 
 
+Once a development in a subbranch has been completed and ready for merging back into a parent branch, there are 2 main options:
+* if the same developer owns both branches, then [s]he merges the branches
+* if the sub-branch developer does not own parent branch, [s]he sends a pull request to the parent branch owner requesting pulling the sub-branch changes to the parent branch.  
