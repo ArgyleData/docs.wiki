@@ -1,3 +1,7 @@
+## Preface
+
+There are many documents written on Git. These are just my notes based on the questions about Git voiced here in Argyle Data. While RTFM is always a sound advice, I tried to answer as many questions as I could here. IR
+
 ## General Git Principles
 
 Git - a modern Source Control System. Here are features of Git that are important to understand for the purpose of this article.
