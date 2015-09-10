@@ -44,5 +44,25 @@ To switch between branches
     - show branches (highlighting current one)
 ```
 
+## Rules of proper behavior when working on branch
+
+Let's assume we are working within branch **current** which has a parent named **parent**. This means that at certain point **current** deviated from **parent**.
+
+An ultimate purpose of any branch to get merged into a parent branch. And while working on a sub-branch there is always a chance that a sub-branch may get out of sync with a parent branch. Possible causes could be:
+* The parent branch has another sub-branch which got merged into parent branch
+* The parent branch undergoes some hotfixes because of production mishaps
+
+Therefore it is highly recommended to synchronize a branch with a parent branch often. At least daily. To do that use a sequence of commands:
+```
+  # switch to parent branch
+  git checkout **parent**
+  # get latest changes from remote repository
+  git pull
+  # switch back to development branch
+  git checkout **current**
+  # merge with parent
+  git merge **parent**
+```
+
 ## Proposed structure of non-Java project
 
