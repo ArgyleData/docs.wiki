@@ -63,8 +63,9 @@ At least daily. To do that use a sequence of commands (here we synchronize devel
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
 
 1. **develop** branch is used to deliver results to QA (``` master --> develop ```)
-1. there is an intermediate branch between master and develop, let's call it **stable** ``` master --> stable --> develop ```
-
+xxx
+1. there is an intermediate branch between master and develop ( ``` master --> stable --> develop ```)
+xxx
 
 * * developers check in their code to **develop** branch
 * * once a development cycle is 
