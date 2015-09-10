@@ -15,6 +15,8 @@ To use a git on local machine one needs to install Git. Once Git is installed, t
 
 For Git on Mac OS please follow the link [https://gist.github.com/trey/2722934](https://gist.github.com/trey/2722934). This procedure requires Homebrew installer for Mac - if you don't have it installed, you could find instructions [here](http://coolestguidesontheplanet.com/installing-homebrew-os-x-yosemite-10-10-package-manager-unix-apps/).
 
+For Git on Linux here is probably one of the best references - [https://wiki.archlinux.org/index.php/Git](https://wiki.archlinux.org/index.php/Git).
+
 ### Local and remote repositories
 
 A local Git environment can be created in any directory. A command ``` git init ``` effectively create all necessary structures in the working directory, and all changes in the directory and subdirectory will be immediately traced.
