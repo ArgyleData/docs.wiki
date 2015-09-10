@@ -32,3 +32,31 @@ Normally a developer just clones a remote repository into a local repository, th
 git clone git@github.com:ArgyleData/extract.git
 ```
 This is a command to clone Extractor code into a local repository.
+
+## Branches and commits
+
+A git repository is basically made out of few basic parts
+* files - source files kept in the repository
+* commits - stored update actions containing deltas (source changes) and some metadata
+* branches - special markers of certain kind
+* labels - special markers of another kind 
+
+When a repository gets created it has an initial state and a base branch **master**.
+
+To check which branch you are in, issue command
+```
+git branch
+```
+It will show you all the branches and highlight the current branch. If a Git prompt has been installed, then the shell prompt will always tell you what branch you are in.
+
+After some changes have been made, following command shows all the pending changes.
+```
+git status
+```
+
+Commands ``` add ```, ``` rm ```, give additional control over the changes to be committed. Eventually a following command creates a new commit:
+```
+git commit -m "comment - what exactly is contained in this commit"
+```
+
+
