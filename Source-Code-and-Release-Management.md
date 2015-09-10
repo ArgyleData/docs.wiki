@@ -65,7 +65,9 @@ There is a chance that merge fails - normally when changes made to **develop** c
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
 
 Scenario 1: **develop** branch is used to deliver results to QA 
+
 ``` master --> develop ```
+
 In such scenario:
 * developers check in their code to **develop** branch
 * once a **develop** branch is ready for QA, it gets frozen. 
@@ -74,11 +76,19 @@ In such scenario:
 * Once **develop** is unfrozen, every developer needs to pull **develop** to make sure all fixes made to **develop** have been applied to a local repository
 
 Scenario 2: there is a branch between **master** and **develop** (here we call it **stable**)
+
 ``` master --> stable --> develop ```
+
 In such scenario:
 * branch **stable** belongs to QA
 * developers check in their code to **develop** branch
-* once the code is ready for testing, QA merges **develop** into **stable** (perhaps freezing **develop** for a brief moment). Then **develop** is given back to developers, while QA tests code on **stable**.
+* once the code is ready for testing, QA merges **develop** into **stable** (perhaps freezing **develop** for a brief moment). Then **develop** is given back to developers, while QA tests code on **stable**
+* while QA tests in **stable** development takes place. Once **stable** is fully tested, it has to be merged into **develop**
+* once **stable** is backmerged to **develop**, every developer should pull **develop** to synchronize one's code with **develop**.
+
+For small development teams Scenario 1 could be more appropriate. With this scenario we have less branches, less merges and therefore less overhead. Of course, freezing **develop** is a restriction, but developers may continue development in local repository without pushing it to remote and stay in development cycle. Besides, if there are errors during QA, developers are likely to be tied up to fix them.
+
+For bigger development teams Scenario 2 could be preferable since it freezes **develop** only for a short time. Developers have their own branch and QA have their own branch. The downside is that when merging **stable** into **develop** may break the latter, and it will be frozen anyway (until the break is fixed)
 
 ## Proposed structure of non-Java project
 
