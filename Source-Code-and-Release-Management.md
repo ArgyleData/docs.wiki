@@ -18,8 +18,10 @@ For developers there is normally a designated development branch called **develo
 
 Once the code in **develop** is ready for testing, there are 2 main options:
 
-* if we have a **stable** branch between **master** and **develop**, **develop** gets merged into **stable**, **stable** gets frozen (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets unfrozen and eventually merged to **master**.```
-xxx```
+* if we have a **stable** branch between **master** and **develop**, **develop** gets merged into **stable**, **stable** gets frozen (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets unfrozen and eventually merged to **master**.
+```
+xxx
+```
 
 * if we use **develop** for both development and testing, then during QA cycle **develop** is frozen and developers don't commit their changes to **develop** until freeze is cancelled. For a small development team (especially for a single developer working on the project) this is a much simpler and usually a sufficient arrangement. However **develop** needs to be merged to **master** immediately before unfreezing, otherwise we may lose a tested version.
 
