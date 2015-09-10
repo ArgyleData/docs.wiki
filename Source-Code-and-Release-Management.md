@@ -64,14 +64,14 @@ There is a chance that merge fails - normally when changes made to **develop** c
 
 **RULE 2:** There should be a branch used by QA for testing. There are 2 main scenarios.
 
-1. **develop** branch is used to deliver results to QA (``` master --> develop ```)
-
+Scenario 1: **develop** branch is used to deliver results to QA 
+``` master --> develop ```
 In such scenario:
 * developers check in their code to **develop** branch
-* once a development cycle is 
+* once a **develop** branch is ready for QA, it gets frozen. During freeze time no more pushes are allowed for **develop** except for bug fixes. Once **develop** gets fixed (and presumable merged to **master**), it gets unfrozen and developers can commit to **develop** again
 
-2. there is a branch between master and develop ( ``` master --> stable --> develop ```)
-
+Scenario 2: there is a branch between **master** and **develop** (here we call it **stable**)
+``` master --> stable --> develop ```
 In such scenario:
 * developers check in their code to **develop** branch
 
