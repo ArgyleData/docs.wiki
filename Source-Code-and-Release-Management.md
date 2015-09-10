@@ -26,6 +26,23 @@ It is a good practice to keep **master** branch for stable versions of the code.
 
 For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. This branch can also be used for QA.
 
+If **develop** branch does not exist yet, it can be created on a local repository and pushed to remote repository.
+```
+git checkout -b develop
+git push origin develop
+```
+After these two commands **develop** branch will exist on both local and remote repositories and its content will be identical to one on **master**. However from now on commits to **master** and **develop** will be independent.
+
+A few useful commands:
+```
+To switch between branches
+  git checkout develop
+    - switch to a branch develop
+  git checkout master
+    - switch to a branch master
+  git branch
+    - show branches (highlighting current one)
+```
 
 ## Proposed structure of non-Java project
 
