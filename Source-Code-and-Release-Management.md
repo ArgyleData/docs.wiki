@@ -37,19 +37,17 @@ Once the code in **develop** is ready for testing, there are 2 main options:
 
 * if we use **develop** for both development and testing, then during QA cycle **develop** is frozen and developers don't commit their changes to **develop** until freeze is cancelled. For a small development team (especially for a single developer working on the project) this is a much simpler and usually a sufficient arrangement. However **develop** needs to be merged to **master** immediately before unfreezing, otherwise we may lose a tested version.
 ```
-   master    stable    develop   subbranch1  subbranch2
-     :          :          * <------merged
-     :          :          * <-----------------merged
-     :          * <-----merged        :           :
-     :     <FROZEN>        :          :           :
-     :        test         :          :           :
-     :      fix bugs       :          :           :
-     :       tested        :          :           :
-     :     <UNFROZEN>      :          :           :
-     * <-----merged        :          :           :
-             merged------> *          :           :
-                        merged------> *           :
-                        merged------------------> *      
+   master    develop   subbranch1  subbranch2
+     :          * <------merged
+     :          * <-----------------merged
+     :     <FROZEN>        :           :
+     :        test         :           :
+     :      fix bugs       :           :
+     :       tested        :           :
+     * <-----merged        :           :
+           <UNFROZEN>      :           :
+             merged------> *           :
+             merged------------------> *      
 ```
 
 
