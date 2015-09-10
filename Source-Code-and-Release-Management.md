@@ -66,6 +66,13 @@ To push a new branch to a remote repository use following command:
 git push origin <branch-name>
 ```
 
+###Branch names
+There are 2 most popular conventions to name sub-branches
+* by feature. If for example we develop a new database engine for a project, the branch could be **feature-database**
+* by developer. If a developer wants to have a personal branch, recommended convention is ""user-jdoe**
+
+While those naming conventions may be optional in small groups of developers, it is a good habit to use them.
+
 
 
 
