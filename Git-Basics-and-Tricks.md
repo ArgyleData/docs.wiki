@@ -10,4 +10,5 @@ Git - a modern Source Control System. Here are features of Git that are importan
 * When a project is supposed to be used as a starting point of another project, it can be forked. Fork creates a separate repository. 
 
 ### Local and remote repositories
-TBD
+
+A local Git environment can be created in any directory. A command ``` git init ``` effectively create all necessary structures in the working directory, and all changes in the directory and subdirectory will be immediately traced.
