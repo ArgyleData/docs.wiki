@@ -50,6 +50,23 @@ Once the code in **develop** is ready for testing, there are 2 main options:
              merged------------------> *      
 ```
 
+##Sub-develop branches
+
+To create a sub-branch of develop one needs to get into develop branch and then create a sub-branch:
+```
+git checkout develop
+git checkout -b <branch-name>
+```
+Once a sub-branch exists, from now on one can go directly to that branch by issuing
+```
+git checkout <branch-name>
+```
+To push a new branch to a remote repository use following command:
+```
+git push origin <branch-name>
+```
+
+
 
 
 
