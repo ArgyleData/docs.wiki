@@ -68,12 +68,17 @@ Scenario 1: **develop** branch is used to deliver results to QA
 ``` master --> develop ```
 In such scenario:
 * developers check in their code to **develop** branch
-* once a **develop** branch is ready for QA, it gets frozen. During freeze time no more pushes are allowed for **develop** except for bug fixes. Once **develop** gets fixed (and presumable merged to **master**), it gets unfrozen and developers can commit to **develop** again
+* once a **develop** branch is ready for QA, it gets frozen. 
+* During freeze time no more pushes are allowed for **develop** except for bug fixes. 
+* Once **develop** gets fixed (and presumable merged to **master**), it gets unfrozen and developers can commit to **develop** again
+* Once **develop** is unfrozen, every developer needs to pull **develop** to make sure all fixes made to **develop** have been applied to a local repository
 
 Scenario 2: there is a branch between **master** and **develop** (here we call it **stable**)
 ``` master --> stable --> develop ```
 In such scenario:
+* branch **stable** belongs to QA
 * developers check in their code to **develop** branch
+* once the code is ready for testing, QA merges **develop** into **stable** (perhaps freezing **develop** for a brief moment). Then **develop** is given back to developers, while QA tests code on **stable**.
 
 ## Proposed structure of non-Java project
 
