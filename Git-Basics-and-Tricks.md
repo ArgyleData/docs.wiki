@@ -20,7 +20,9 @@ For Git on Linux here is probably one of the best references - [https://wiki.arc
 ### Local and remote repositories
 
 A local Git environment can be created in any directory. A command 
-``` git init ```
+``` 
+git init 
+```
 effectively create all necessary structures in the working directory, and all changes in the directory and subdirectory will be immediately traced.
 
 A remote repository is created on Github. Normally developers do not deal with creation of remote repositories, so this process we will not discuss here. 
