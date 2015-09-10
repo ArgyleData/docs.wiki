@@ -68,11 +68,12 @@ git push origin <branch-name>
 
 ###Branch names
 There are 2 most popular conventions to name sub-branches
-* by feature. If for example we develop a new database engine for a project, the branch could be **feature-database**
-* by developer. If a developer wants to have a personal branch, recommended convention is ""user-jdoe**
+* by feature. If for example we develop a new database engine for a project, the branch could be **feature-database**. These branches usually get disposed of once a new feature has been incorporated into a parent branch.
+* by developer. If a developer wants to have a personal branch, recommended convention is **user-jdoe**. These branches tend to persist after multiple merges into a parent branch, but it is important to proactively synchronize them.
 
 While those naming conventions may be optional in small groups of developers, it is a good habit to use them.
 
+## A typical behavior pattern for a developer during Sprint cycle
 
 
 
