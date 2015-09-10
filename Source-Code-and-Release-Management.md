@@ -1,5 +1,10 @@
 # Source Code and Release Management
 
+1. asdf
+* 1. asdf
+* 1. asdf
+1. asdf
+
 ## General Git Principles
 
 Git - a modern Source Control System. Here are features of Git that are important to understand for the purpose of this article.
