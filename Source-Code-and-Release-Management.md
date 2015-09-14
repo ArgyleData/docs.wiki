@@ -2,6 +2,7 @@
 
 ## Proposed structure of Java project
 There are at least two dimensions upon which we could divide a project into branches.
+
 ### Snapshot/Release dimensions
 A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
 
@@ -13,6 +14,10 @@ It is a good practice to keep **master** branch for stable versions of the code.
 Below **master** there should be a branch for testing where QA engineers test the code. Traditionally this branch (if exists) is called **stable** because most of the time it contains the latest fully tested code. This could is supposed to be merged into **master**. It is still a good idea to keep this branch separately from **master** which is supposed to have latest fully tested code all the time.
 
 NOTE. Sometimes **stable** is combined with **develop** (see below) and then the name **develop** prevails.
+
+If there is more than one developer on the project, it might make sense to have sub-branches under **develop** with **develop** as a merging point.
+
+### Summary - 
 
 For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. When there is just a handful of developers, they could work in parallel in the **develop** branch. For a bigger team it may make sense to have sub-branches of **develop** for either features or individual developers. Once development in the sub-branch is fi**nished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
 
