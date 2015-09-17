@@ -32,9 +32,9 @@ If there is more than one developer on the project, it might make sense to have 
    master <-- develop [ <-- userbranch ] 
 ```
 
-###_ PROPOSAL - let's keep only releases on **master** and only snapshots everywhere else. This would greatly simplify the process._
+**_ PROPOSAL - let's keep only releases on **master** and only snapshots everywhere else. This would greatly simplify the process._**
 
-### Proposed structure 
+### Repository structure 
 
 For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. 
 
