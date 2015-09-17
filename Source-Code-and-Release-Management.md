@@ -110,6 +110,13 @@ Every developer should stay in one's branch. It could be **develop**. It could b
 
 There is a chance that changes made to a parent branch conflict with your local commits (not pushed yet). While this may be an obstacle, there is no way around - our changes need to be consistent with other people's changes. The rule of thumb is - first commit takes priority, and new changes need to be fixed to be in accord with old ones. It is always a good idea for developers to cooperate on the best way of merging changes. Having this synchronization frequent is the best way to detect and resolve conflicts fast. 
 
+###Rule 2 - always provide meaningful messages to local commits
+
+When we look at the branch history (```git log``` or ```git log --graph```) we can see the commits with their opaque IDs and messages created for each commit. It is a good idea to make those messages descriptive. Even better, if the task is documented int Issue Tracking system, it could be a good idea to put a reference to the ticked directly into the message. For example, if we have a Pivotal Tracker item 12345678, then a commit command could be like this:
+```
+   git commit -m '[#12345678] - adding consistency check on ...'
+```
+
 
 =======
 Actual development may happen directly in the **develop** branch or in sub-branches.
