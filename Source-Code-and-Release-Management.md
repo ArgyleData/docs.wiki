@@ -50,10 +50,10 @@ Once the code in **develop** is ready for testing, there are 2 main options:
      :          :          * <-----------------merged
      :     <UNFROZEN>      :          :           :
      :          * <-----merged        :           :
-     :     <FROZEN>        :          :           :
      :        test         :          :           :
      :      fix bugs       :          :           :
      :       tested        :          :           :
+     :     <FROZEN>        :          :           :
      * <-----merged        :          :           :
              merged------> *          :           :
                         merged------> *           :
