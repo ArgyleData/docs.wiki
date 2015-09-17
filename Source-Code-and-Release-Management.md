@@ -117,6 +117,9 @@ When we look at the branch history (```git log``` or ```git log --graph```) we c
    git commit -m '[#12345678] - adding consistency check on ...'
 ```
 
+###Rule 3 - pulling before pushing
+
+If there is a chance that somebody else may be working on the same branch, always use pull before pushing. Pull will merge your changes with other people changes, and if there is no conflicts, you can push right away. If there is a conflict, it needs to be resolved before pushing to your branch.
 
 =======
 Actual development may happen directly in the **develop** branch or in sub-branches.
