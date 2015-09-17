@@ -19,7 +19,9 @@ A snapshot represents a prospect for a new release. While code is still is in de
 ### Team dimension
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
 
-Below **master** there should be a branch for testing where QA engineers test the code. Traditionally this branch (if exists) is called **stable** because most of the time it contains the latest fully tested code. This could is supposed to be merged into **master**. It is still a good idea to keep this branch separately from **master** which is supposed to have latest fully tested code all the time.
+Below **master** there should be a branch for testing where QA engineers test the code. Traditionally this branch (if exists) is called **stable** because most of the time it contains the latest fully tested code. This could is supposed to be merged into **master**. It is still a good idea to keep this branch separately from **master** which is supposed to have latest fully tested code all the time. 
+
+Underneath **stable** is **develop** branch, which is a highest point where development happens. 
 
 ```
    master <-- stable <-- develop [ <-- userbranch ] 
@@ -35,7 +37,7 @@ _We will keep only releases on **master** and only snapshots everywhere else. Th
 
 ### Repository structure 
 
-For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
+**develop** branch is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
 
 Sometimes it might make sense to have sub-branches under **develop** with **develop** as a merging point. Once development in the sub-branch is finished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
 
