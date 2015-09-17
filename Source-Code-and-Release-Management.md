@@ -101,8 +101,14 @@ While those naming conventions may be optional in small groups of developers, it
 
 ## A typical behavior pattern for a developer during Sprint cycle
 
+###Rule 1. Know your branch and its parent branch
 
+Every developer should stay in one's branch. It could be **develop**. It could be **feature-abc** or **user-xyz**. If there is more than one developer on a branch then it is a good idea to start a day with merging from the parent branch. 
+```
+   git merge <parent>
+```
 
+There is a chance that changes made to a parent branch conflict with your local commits (not pushed yet). While this may be an obstacle, there is no way around - our changes need to be consistent with other people's changes. The rule of thumb is - first commit takes priority, and new changes need to be fixed to be in accord with old ones. It is always a good idea for developers to cooperate on the best way of merging changes. Having this synchronization frequent is the best way to detect and resolve conflicts fast. 
 
 
 =======
