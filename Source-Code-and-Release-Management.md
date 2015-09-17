@@ -21,6 +21,10 @@ It is a good practice to keep **master** branch for stable versions of the code.
 
 Below **master** there should be a branch for testing where QA engineers test the code. Traditionally this branch (if exists) is called **stable** because most of the time it contains the latest fully tested code. This could is supposed to be merged into **master**. It is still a good idea to keep this branch separately from **master** which is supposed to have latest fully tested code all the time.
 
+```
+   master <-- stable <-- develop [ <-- userbranch ] 
+```
+
 NOTE. Sometimes **stable** is combined with **develop** (see below) and then the name **develop** prevails.
 
 If there is more than one developer on the project, it might make sense to have sub-branches under **develop** with **develop** as a merging point.
