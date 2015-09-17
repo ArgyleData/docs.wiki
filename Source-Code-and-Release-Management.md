@@ -46,17 +46,17 @@ Once development in the sub-branch is finished, the code is either directly merg
 
 Once the code in **develop** is ready for testing, there are 2 main options:
 
-* if we have a **stable** branch between **master** and **develop**, **develop** gets merged into **stable**, **stable** gets frozen (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets unfrozen and eventually merged to **master**.
+* If we have a **stable** branch between **master** and **develop**, it is frozen for changes most of the time. During QA cycle **stable** gets unfrozen, **develop** gets merged into **stable**, and **stable** gets frozen again (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets merged to **master**.
 ```
    master    stable    develop   subbranch1  subbranch2
      :          :          * <------merged
      :          :          * <-----------------merged
+     :     <UNFROZEN>      :          :           :
      :          * <-----merged        :           :
      :     <FROZEN>        :          :           :
      :        test         :          :           :
      :      fix bugs       :          :           :
      :       tested        :          :           :
-     :     <UNFROZEN>      :          :           :
      * <-----merged        :          :           :
              merged------> *          :           :
                         merged------> *           :
