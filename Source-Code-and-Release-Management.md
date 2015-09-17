@@ -8,7 +8,7 @@ A release is a marked/labeled version of software ready for deployment and distr
 
 A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
 
-<Example - releases history>
+**_Example - releases history_**
 ```
     1.0.0-SNAPSHOT 
                     1.0.0
