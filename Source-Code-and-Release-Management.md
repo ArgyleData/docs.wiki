@@ -103,7 +103,7 @@ While those naming conventions may be optional in small groups of developers, it
 
 ## A typical behavior pattern for a developer during Sprint cycle
 
-###Rule 1. Know your branch and its parent branch
+###Rule 1. Merge down
 
 Every developer should stay in one's branch. It could be **develop**. It could be **feature-abc** or **user-xyz**. If there is more than one developer on a branch then it is a good idea to start a day with merging from the parent branch. 
 ```
@@ -122,6 +122,31 @@ When we look at the branch history (```git log``` or ```git log --graph```) we c
 ###Rule 3 - pulling before pushing
 
 If there is a chance that somebody else may be working on the same branch, always use pull before pushing. Pull will merge your changes with other people changes, and if there is no conflicts, you can push right away. If there is a conflict, it needs to be resolved before pushing to your branch.
+
+
+###Rule 4 - pull requests
+
+If the parent branch is owned by another developer (group) that the current branch, the developer pushes into one's own branch and creates a pull request - for parent branch owner to pull developer's changes. This is also a way to make one's changes visible for code reviews and discussions.
+
+A pull request can be created from command line by using ```git request-pull``` command. However **github** offers a more intuitive way of creating pulling requests, and this is a recommended course of actions.
+
+##Rule 5 - merging up
+
+Whoever owns the parent branch (the same developer or another one who received a pull request) eventually merges a sub-branch to the parent branch. After the merge a parent branch contains all info from the sub-branch including full commit history.
+```
+   git checkout <parent>
+   git merge <sub-branch>
+```
+
+Of course, conflicts need to be resolved and fixed in parent branch. If a sub-branch has been created to deliver a feature, we might not need to keep it. In such case we could use **github** to delete a sub-branch. If this is a well known branch, then we may need to get back to it and continue our development.
+```
+   git checkout <sub-branch>
+```
+
+_NOTE. If we merge up to or down from **master**, there will be conflicts in **pom.xml** files, because **master** contains release version and any sub-branch contains SNAPSHOT versions. These conflicts need to be resolved manually and committed/pushed immediately after merge._ 
+
+
+
 
 =======
 Actual development may happen directly in the **develop** branch or in sub-branches.
