@@ -27,7 +27,6 @@ Below **master** there should be a branch for testing where QA engineers test th
 
 Sometimes **stable** is combined with **develop** and then the name **develop** prevails.
 
-If there is more than one developer on the project, it might make sense to have sub-branches under **develop** with **develop** as a merging point.
 ```
    master <-- develop [ <-- userbranch ] 
 ```
@@ -36,13 +35,9 @@ _We will keep only releases on **master** and only snapshots everywhere else. Th
 
 ### Repository structure 
 
-For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. 
+For developers there is normally a designated development branch called **develop**. This is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
 
-When there is just a handful of developers, they could work in parallel in the **develop** branch. 
-
-For a bigger team it may make sense to have sub-branches of **develop** for either features or individual developers. 
-
-Once development in the sub-branch is finished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
+Sometimes it might make sense to have sub-branches under **develop** with **develop** as a merging point. Once development in the sub-branch is finished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
 
 Once the code in **develop** is ready for testing, there are 2 main options:
 
