@@ -1,5 +1,8 @@
 # Source Code and Release Management
 
+
+
+
 ## Proposed structure of Java project
 There are at least two dimensions upon which we could divide a project into branches.
 
