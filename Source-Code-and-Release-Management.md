@@ -1,7 +1,6 @@
 # Source Code and Release Management
 
-
-
+# UNDER CONSTRUCTION
 
 ## Proposed structure of Java project
 There are at least two dimensions upon which we could divide a project into branches.
@@ -22,23 +21,16 @@ A snapshot represents a prospect for a new release. While code is still is in de
 ### Team dimension
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
 
-Below **master** there should be a branch for testing where QA engineers test the code. Traditionally this branch (if exists) is called **stable** because most of the time it contains the latest fully tested code. This could is supposed to be merged into **master**. It is still a good idea to keep this branch separately from **master** which is supposed to have latest fully tested code all the time. 
+Below **master** there should be a branch for testing where QA engineers test the code. 
 
-Underneath **stable** is **develop** branch, which is a highest point where development happens. 
+There should be also branches for developers.
 
-```
-   master <-- stable <-- develop [ <-- userbranch ] 
-```
-
-Sometimes **stable** is combined with **develop** and then the name **develop** prevails.
-
-```
-   master <-- develop [ <-- userbranch ] 
-```
-
-_We will keep only releases on **master** and only snapshots everywhere else. This would greatly simplify the process._
 
 ### Repository structure 
+
+We will have two fixed branches for every repository - **master** and **develop**.
+
+These branches will have very specific functions:
 
 **develop** branch is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
 
