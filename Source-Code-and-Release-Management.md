@@ -1,7 +1,7 @@
 # Source Code and Release Management
 
 # UNDER CONSTRUCTION
-
+# START OF VERIFIED CHANGES
 ## Proposed structure of Java project
 There are at least two dimensions upon which we could divide a project into branches.
 
@@ -41,7 +41,7 @@ Sometimes it might make sense to have sub-branches under **develop** with **deve
 
 Below **develop** branch there could be as many branches as developers deem necessary. _**The important thing to know is that this branch is frozen whenever QA cycle starts.**_ 
 
-
+# END OF VERIFIED CHANGES
 
 
 
