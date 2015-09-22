@@ -25,12 +25,13 @@ Below **master** there should be a branch for testing where QA engineers test th
 
 There should be also branches for developers.
 
-
 ### Repository structure 
 
 We will have two fixed branches for every repository - **master** and **develop**.
 
-These branches will have very specific functions:
+These branches will have very specific functions. These functions need to be understood very precisely, because generic words are interpreted by different people differently. Furthermore, different companies used different policies and it is not our goal to follow policies from past lives. We need to agree on new meanings of the words and use them consistently.
+
+**master** branch is used for fully tested release-ready code. Ideally every commit to **master** should be eligible for deployment. Practically there is a chance that merge fails or some errors make a commit to master broken. Once **master** branch is fixed, it is eligible for release cut.  
 
 **develop** branch is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
 
