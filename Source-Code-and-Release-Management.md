@@ -2,13 +2,12 @@
 
 # UNDER CONSTRUCTION
 # START OF VERIFIED CHANGES
-## Proposed structure of Java project
-There are at least two dimensions upon which we could divide a project into branches.
+# Proposed structure of Java project
 
-### Snapshot/Release dimensions
-A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
+There are at two states of the codebase - **release** and **snapshot**.
 
-A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
+-A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
+-A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
 
 **_Example - releases history_**
 ```
@@ -18,7 +17,15 @@ A snapshot represents a prospect for a new release. While code is still is in de
                     1.0.1
 ```
 
-### Team dimension
+## Actors and roles
+There are following 3 roles involved in the project:
+- release manager
+- QA engineer
+- developer
+
+
+
+
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
 
 Below **master** there should be a branch for testing where QA engineers test the code. 
