@@ -37,6 +37,17 @@ These branches will have very specific functions. These functions need to be und
 
 Sometimes it might make sense to have sub-branches under **develop** with **develop** as a merging point. Once development in the sub-branch is finished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
 
+**develop** branch will be used for testing during QA cycle. During this time it will be frozen and unavailable for pushing.
+
+Below **develop** branch there could be as many branches as developers deem necessary. _**The important thing to know is that this branch is frozen whenever QA cycle starts.**_ 
+
+
+
+
+
+
+
+
 Once the code in **develop** is ready for testing, there are 2 main options:
 
 * If we have a **stable** branch between **master** and **develop**, it is frozen for changes most of the time. During QA cycle **stable** gets unfrozen, **develop** gets merged into **stable**, and **stable** gets frozen again (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets merged to **master**.
