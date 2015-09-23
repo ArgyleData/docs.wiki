@@ -75,7 +75,7 @@ Roles of each branch:
 - **master** a branch of deployable versions that belongs to release management.
 - **develop** is a meeting point between developers and QA. During development cycle developers push their changes to this branch. During QA cycle developers should not push anything to **develop** except QA-initiated hotfixes.
 - **inProcess** is a suggested branch for changes that will definitely make into new release. These include enhancements, refactoring and other work that does not add any new significant testing. All unit-tested changes to **inProcess** will be merged to **develop** for a QA cycle. This branch can have subbranches for whatever reasons, most likely to provide private branches for different developers.
-- **feature_xxx** - feature branches for features to add to the product. These features usually require some additional testing. The feature may or may not make it into **develop** depending on testing capacities.
+- **feature_xxx** - feature branches for features to add to the product. These features usually require some additional testing. The feature may or may not make it into **develop** during current sprint depending on testing capacities.
 
 The following diagram shows a process flow of development, QA and release management.
 
@@ -170,6 +170,7 @@ From now on a new branch permanently exists on the remote repository.
 NOTE. It is highly recommended to erase local repository and clone it again once in a while. Especially in the situations where you need to delete certain branches, which is much easier to do from Github UI. While this can be done in command line, eventually discrepancies will creep on. It is recommended to find a moment when all local changes have been pushed, simply delete the local repository and re-clone Github again. This is the only way to guarantee that your local copy is identical to the remote repository.
 
 ## Development chores
+This is not a subject of current article. Users are recommended to RTFM [here](https://www.atlassian.com/git/tutorials/).
 
 # END OF VERIFIED CHANGES
 
