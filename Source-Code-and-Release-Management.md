@@ -157,7 +157,15 @@ irving-macpro:extract irvingrabin (develop) $ git checkout -b feature_abc
 irving-macpro:extract irvingrabin (feature_abc) $
 ```
 
-
+### Saving a local sub-branch to remote repository
+```
+irving-macpro:extract irvingrabin (feature_abc) $ git push origin feature_abc
+Total 0 (delta 0), reused 0 (delta 0)
+To git@github.com:ArgyleData/extract.git
+ * [new branch]      feature_abc -> feature_abc
+irving-macpro:extract irvingrabin (feature_abc) $
+```
+From now on a new branch permanently exists on the remote repository
 
 # END OF VERIFIED CHANGES
 
