@@ -6,8 +6,8 @@
 
 There are at two states of the codebase - **release** and **snapshot**.
 
--A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
--A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
+- A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
+- A snapshot represents a prospect for a new release. While code is still is in development, shapshots are built continuously for debugging and testing purposes. A snapshot is supposed to have a version next after the current release. For example, if a current release is 1.0.6, then a snapshot version could be 1.0.7-SNAPSHOT. If next release is supposed to be a major release, then snapshot could be 1.1.0-SNAPSHOT or 2.0.0-SNAPSHOT.
 
 **_Example - releases history_**
 ```
@@ -54,6 +54,7 @@ Role of QA engineer includes following chores:
 - if there are any errors in **master**, downmerge fixes to **develop**, make sure **develop** is not broken
 - once **develop** is unfrozen downmerge bug fixes to all sub-branches of **develop**
 
+# END OF VERIFIED CHANGES
 
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
 
@@ -77,7 +78,7 @@ Sometimes it might make sense to have sub-branches under **develop** with **deve
 
 Below **develop** branch there could be as many branches as developers deem necessary. _**The important thing to know is that this branch is frozen whenever QA cycle starts.**_ 
 
-# END OF VERIFIED CHANGES
+
 
 
 
