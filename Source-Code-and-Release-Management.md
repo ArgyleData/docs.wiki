@@ -1,9 +1,5 @@
 # Source Code and Release Management
 
-# UNDER CONSTRUCTION
-# START OF VERIFIED CHANGES
-# Proposed structure of Java project
-
 There are at two states of the codebase - **release** and **snapshot**.
 
 - A release is a marked/labeled version of software ready for deployment and distribution. Once a release branch has been created, it is not supposed to be edited. The only changes which are expected are hotfixes, i.e. fixed for detected errors. Every release has its number, say, 1.0.6.
@@ -199,34 +195,17 @@ Also always run pull before every push.
 NOTE. ```git pull``` pulls data from remote repository only for the current branch. If you are working on multiple branches this command requires accuracy. ```git up``` refreshes all branches, but it is not a part of standard Git and needs to be installed separately.
 
 ### Merging down
-Without ```git up``` installed, merging down would take following steps 
-```
-```
+First - before merging branches, make sure that there is no outstanding updates in your branch.
 
-# END OF VERIFIED CHANGES
-
-##Sub-develop branches
-
-To create a sub-branch of develop one needs to get into develop branch and then create a sub-branch:
+Without ```git up``` installed, merging down would take following steps (here **develop** is a parent branch, **feature_abc** is a child branch. 
 ```
 git checkout develop
-git checkout -b <branch-name>
+git status
 ```
-Once a sub-branch exists, from now on one can go directly to that branch by issuing
+This will show if there are any outstanding changes in develop. 
 ```
-git checkout <branch-name>
+git pull
 ```
-To push a new branch to a remote repository use following command:
-```
-git push origin <branch-name>
-```
-
-###Branch names
-There are 2 most popular conventions to name sub-branches
-* by feature. If for example we develop a new database engine for a project, the branch could be **feature-database**. These branches usually get disposed of once a new feature has been incorporated into a parent branch.
-* by developer. If a developer wants to have a personal branch, recommended convention is **user-jdoe**. These branches tend to persist after multiple merges into a parent branch, but it is important to proactively synchronize them.
-
-While those naming conventions may be optional in small groups of developers, it is a good habit to use them.
 
 ## A typical behavior pattern for a developer during Sprint cycle
 
