@@ -54,15 +54,20 @@ Role of QA engineer includes following chores:
 - if there are any errors in **master**, downmerge fixes to **develop**, make sure **develop** is not broken
 - once **develop** is unfrozen downmerge bug fixes to all sub-branches of **develop**
 
+
+# Proposed Repository structure 
+```
+  master   <--   develop  <-- _feature_abc_
+                          <-- feature_xyz
+                          <-- inProcess
+                              <-- user_klm
+                              <-- user_pqr
+```
+
+
+
+
 # END OF VERIFIED CHANGES
-
-It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
-
-Below **master** there should be a branch for testing where QA engineers test the code. 
-
-There should be also branches for developers.
-
-### Repository structure 
 
 We will have two fixed branches for every repository - **master** and **develop**.
 
