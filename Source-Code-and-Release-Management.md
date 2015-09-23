@@ -57,11 +57,12 @@ Role of QA engineer includes following chores:
 
 # Proposed Repository structure 
 ```
-  master   <--   develop  <-- _feature_abc_
-                          <-- feature_xyz
-                          <-- inProcess
-                              <-- user_klm
-                              <-- user_pqr
+  master   <--   develop  [<-- feature_abc]
+                          [<-- feature_xyz]
+                          [<-- inProcess
+                              [<-- user_klm]
+                              [<-- user_pqr]
+                          ]
 ```
 
 
