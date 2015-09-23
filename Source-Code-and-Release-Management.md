@@ -98,6 +98,18 @@ DEV                 merged------------------> *
 
 # Git Cheatsheet
 
+## Creating a local repository
+Within this document we will not address creating a new remote repository. All local repositories are clones of existing corresponding repositories in Github. It is convenient to keep all local repositories within some generic local space such as ``` ~/git ``` or ``` ~/source ```. The choice of local repository location is not legislated.
+
+To clone existing Github repository to your machine use ```git clone``` command.
+
+```
+irving-macpro:git irvingrabin$ pwd
+/Users/irvingrabin/git
+irving-macpro:git irvingrabin$ git clone git@github.com:ArgyleData/ML.git
+Cloning into 'ML'...
+```
+
 ## Branches management
 
 It is highly recommended to install Git Prompt
