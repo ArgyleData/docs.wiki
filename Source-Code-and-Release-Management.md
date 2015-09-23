@@ -104,9 +104,17 @@ Within this document we will not address creating a new remote repository. All l
 To clone existing Github repository to your machine use ```git clone``` command.
 ```
 irving-macpro:git irvingrabin$ pwd
-/Users/irvingrabin/git
+  /Users/irvingrabin/git
 irving-macpro:git irvingrabin$ git clone git@github.com:ArgyleData/ML.git
-Cloning into 'ML'...
+  Cloning into 'ML'...
+  remote: Counting objects: 3283, done.
+  remote: Compressing objects: 100% (12/12), done.
+  remote: Total 3283 (delta 4), reused 0 (delta 0), pack-reused 3271
+  Receiving objects: 100% (3283/3283), 426.81 MiB | 1.11 MiB/s, done.
+  Resolving deltas: 100% (1684/1684), done.
+  Checking connectivity... done.
+irving-macpro:git irvingrabin$ cd ML
+irving-macpro:ML irvingrabin (master) $
 ```
 Once clone is done, a remote repository address gets recorded and is available from now with the name **origin**.
 
@@ -126,27 +134,26 @@ irving-macpro:extract irvingrabin (develop) $
 Whether or not you have Git Prompt, the following command will show all the branches you have in your local repository and which branch is currently active.
 ```
 irving-macpro:extract irvingrabin (develop) $ git branch
-* develop
-  master
+  * develop
+    master
 ```
 
 ### Changing to another existing branch
 ```
 irving-macpro:extract irvingrabin (develop) $ git checkout master
-Switched to branch 'master'
-Your branch is up-to-date with 'origin/master'.
+  Switched to branch 'master'
+  Your branch is up-to-date with 'origin/master'.
 irving-macpro:extract irvingrabin (master) $
 ```
 
 ### Creating a local sub-branch of certain branch
 First, you need to be in a parent branch to create its child. Once you are there, use ```checkout -b``` command.
-
 ```
 irving-macpro:extract irvingrabin (master) $ git checkout develop
-Switched to branch 'develop'
-Your branch is up-to-date with 'origin/develop'.
+  Switched to branch 'develop'
+  Your branch is up-to-date with 'origin/develop'.
 irving-macpro:extract irvingrabin (develop) $ git checkout -b feature_abc
-Switched to a new branch 'feature_abc'
+  Switched to a new branch 'feature_abc'
 irving-macpro:extract irvingrabin (feature_abc) $
 ```
 
