@@ -104,10 +104,26 @@ It is highly recommended to install Git Prompt
 - for Mac Os use [https://gist.github.com/trey/2722934](https://gist.github.com/trey/2722934)
 - for Linux use [http://code-worrier.com/blog/git-branch-in-bash-prompt/](http://code-worrier.com/blog/git-branch-in-bash-prompt/)
 
-This tool would let you know which branch you are in. Here is a sample dialog of my console:
+This tool would let you know which branch you are in. Below there is a sample dialog of my console. You can see right away which branch I am currently in.
 ```
-    irving-macpro:~ irvingrabin$ cd git/extract
-    irving-macpro:extract irvingrabin (develop) $
+irving-macpro:~ irvingrabin$ cd git/extract
+irving-macpro:extract irvingrabin (develop) $
+```
+
+### Displaying your current branch
+Whether or not you have Git Prompt, the following command will show all the branches you have in your local repository and which branch is currently active.
+```
+irving-macpro:extract irvingrabin (develop) $ git branch
+* develop
+  master
+```
+
+### Changing to another existing branch
+```
+irving-macpro:extract irvingrabin (develop) $ git checkout master
+Switched to branch 'master'
+Your branch is up-to-date with 'origin/master'.
+irving-macpro:extract irvingrabin (master) $
 ```
 
 
