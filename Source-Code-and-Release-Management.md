@@ -104,14 +104,12 @@ While Git has been eloquently documented ([here](https://www.atlassian.com/git/t
 These commands set global features for Git. They can be run from any place - all those settings are set per user name.
 ```
 git config --global user.name "First Last"
-    Once you let Git know your name, all your changes will be marked by your name rather than you userid.
-
-git config --global push.default current
-    This is a very useful setting. It tells Git that your local branch names are identical to those
-    on remote repository. Once this is set, you can push your new local branches to remote repositories
-    without extra typing.
 ```
-Many other global commands could be found in docs.
+Once you let Git know your name, all your changes will be marked by your name rather than you userid.
+```
+git config --global push.default current
+```    
+This is a very useful setting. It tells Git that your local branch names are identical to those on remote repository. Once this is set, you can push your new local branches to remote repositories without extra typing.
 
 ## Creating a local repository
 Within this document we will not address creating a new remote repository. All local repositories are clones of existing corresponding repositories in Github. It is convenient to keep all local repositories within some generic local space such as ``` ~/git ``` or ``` ~/source ```. The choice of local repository location is not legislated.
