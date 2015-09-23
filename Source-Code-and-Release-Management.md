@@ -96,6 +96,22 @@ DEV                 merged------------------> *
 
 ```
 
+# Git Cheatsheet
+
+## Branches management
+
+It is highly recommended to install Git Prompt
+- for Mac Os use [https://gist.github.com/trey/2722934](https://gist.github.com/trey/2722934)
+- for Linux use [http://code-worrier.com/blog/git-branch-in-bash-prompt/](http://code-worrier.com/blog/git-branch-in-bash-prompt/)
+
+This tool would let you know which branch you are in. Here is a sample dialog of my console:
+```
+    irving-macpro:~ irvingrabin$ cd git/extract
+    irving-macpro:extract irvingrabin (develop) $
+```
+
+
+
 # END OF VERIFIED CHANGES
 
 ##Sub-develop branches
