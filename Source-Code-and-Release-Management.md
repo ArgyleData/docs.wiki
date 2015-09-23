@@ -160,12 +160,16 @@ irving-macpro:extract irvingrabin (feature_abc) $
 ### Saving a local sub-branch to remote repository
 ```
 irving-macpro:extract irvingrabin (feature_abc) $ git push origin feature_abc
-Total 0 (delta 0), reused 0 (delta 0)
-To git@github.com:ArgyleData/extract.git
- * [new branch]      feature_abc -> feature_abc
+  Total 0 (delta 0), reused 0 (delta 0)
+  To git@github.com:ArgyleData/extract.git
+   * [new branch]      feature_abc -> feature_abc
 irving-macpro:extract irvingrabin (feature_abc) $
 ```
-From now on a new branch permanently exists on the remote repository
+From now on a new branch permanently exists on the remote repository.
+
+NOTE. It is highly recommended to erase local repository and clone it again once in a while. Especially in the situations where you need to delete certain branches, which is much easier to do from Github UI. While this can be done in command line, eventually discrepancies will creep on. It is recommended to find a moment when all local changes have been pushed, simply delete the local repository and re-clone Github again. This is the only way to guarantee that your local copy is identical to the remote repository.
+
+## Development chores
 
 # END OF VERIFIED CHANGES
 
