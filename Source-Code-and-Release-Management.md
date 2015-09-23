@@ -97,6 +97,21 @@ DEV                 merged------------------> *
 ```
 
 # Git Cheatsheet
+While Git has been eloquently documented ([here](https://www.atlassian.com/git/tutorials/) for example), here I explicitly put some commands relevant to our topic.
+
+## Useful Git global commands
+
+These commands set global features for Git. They can be run from any place - all those settings are set per user name.
+```
+git config --global user.name "First Last"
+    Once you let Git know your name, all your changes will be marked by your name rather than you userid.
+
+git config --global push.default current
+    This is a very useful setting. It tells Git that your local branch names are identical to those
+    on remote repository. Once this is set, you can push your new local branches to remote repositories
+    without extra typing.
+```
+Many other global commands could be found in docs.
 
 ## Creating a local repository
 Within this document we will not address creating a new remote repository. All local repositories are clones of existing corresponding repositories in Github. It is convenient to keep all local repositories within some generic local space such as ``` ~/git ``` or ``` ~/source ```. The choice of local repository location is not legislated.
@@ -170,7 +185,25 @@ From now on a new branch permanently exists on the remote repository.
 NOTE. It is highly recommended to erase local repository and clone it again once in a while. Especially in the situations where you need to delete certain branches, which is much easier to do from Github UI. While this can be done in command line, eventually discrepancies will creep on. It is recommended to find a moment when all local changes have been pushed, simply delete the local repository and re-clone Github again. This is the only way to guarantee that your local copy is identical to the remote repository.
 
 ## Development chores
-This is not a subject of current article. Users are recommended to RTFM [here](https://www.atlassian.com/git/tutorials/).
+
+### Morning pull
+
+If you are not the only one developer on the branch, then there is a chance that other developers have pushed their changes to the remote repository. To stay in synch it is recommended to run following command every morning. 
+```
+irving-macpro:extract irvingrabin (feature_abc) $ git checkout develop
+  Switched to branch 'develop'
+  Your branch is up-to-date with 'origin/develop'.
+irving-macpro:extract irvingrabin (develop) $ git pull
+  Already up-to-date.
+```
+Also always run pull before every push.
+
+NOTE. ```git pull``` pulls data from remote repository only for the current branch. If you are working on multiple branches this command requires accuracy. ```git up``` refreshes all branches, but it is not a part of standard Git and needs to be installed separately.
+
+### Merging down
+Without ```git up``` installed, merging down would take following steps 
+```
+```
 
 # END OF VERIFIED CHANGES
 
