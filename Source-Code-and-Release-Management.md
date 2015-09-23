@@ -72,68 +72,31 @@ Role of QA engineer includes following chores:
 ```
 
 Roles of each branch:
-- **master** a branch of deployable versions that belongs to **Release Engineer**.
+- **master** a branch of deployable versions that belongs to release management.
 - **develop** is a meeting point between developers and QA. During development cycle developers push their changes to this branch. During QA cycle developers should not push anything to **develop** except QA-initiated hotfixes.
 - **inProcess** is a suggested branch for changes that will definitely make into new release. These include enhancements, refactoring and other work that does not add any new significant testing. All unit-tested changes to **inProcess** will be merged to **develop** for a QA cycle. This branch can have subbranches for whatever reasons, most likely to provide private branches for different developers.
 - **feature_xxx** - feature branches for features to add to the product. These features usually require some additional testing. The feature may or may not make it into **develop** depending on testing capacities.
 
+The following diagram shows a process flow of development, QA and release management.
+
+```
+STAGE     - - - - - - - - BRANCHES - - - - - - - - -
+
+          master    develop  subdevelop1 subdevelop2
+DEV         :          * <------merged
+DEV         :          * <-----------------merged
+QA          :     <FROZEN>        :           :
+QA          :        test         :           :
+QA          :      fix bugs       :           :
+QA          :       tested        :           :
+QA          * <-----merged        :           :
+QA                <UNFROZEN>      :           :
+DEV                 merged------> *           :
+DEV                 merged------------------> *      
+
+```
 
 # END OF VERIFIED CHANGES
-
-We will have two fixed branches for every repository - **master** and **develop**.
-
-These branches will have very specific functions. These functions need to be understood very precisely, because generic words are interpreted by different people differently. Furthermore, different companies used different policies and it is not our goal to follow policies from past lives. We need to agree on new meanings of the words and use them consistently.
-
-**master** branch is used for fully tested release-ready code. Ideally every commit to **master** should be eligible for deployment. Practically there is a chance that merge fails or some errors make a commit to master broken. Once **master** branch is fixed, it is eligible for release cut.  
-
-**develop** branch is the highest branch whereto developers can commit their changes before full QA cycle. If there is one or a handful of developers, they could work in parallel in the **develop** branch. 
-
-Sometimes it might make sense to have sub-branches under **develop** with **develop** as a merging point. Once development in the sub-branch is finished, the code is either directly merged into **develop** or a pull request is made to owner of **develop** to merge changes.
-
-**develop** branch will be used for testing during QA cycle. During this time it will be frozen and unavailable for pushing.
-
-Below **develop** branch there could be as many branches as developers deem necessary. _**The important thing to know is that this branch is frozen whenever QA cycle starts.**_ 
-
-
-
-
-
-
-
-
-Once the code in **develop** is ready for testing, there are 2 main options:
-
-* If we have a **stable** branch between **master** and **develop**, it is frozen for changes most of the time. During QA cycle **stable** gets unfrozen, **develop** gets merged into **stable**, and **stable** gets frozen again (no changes except for bug fixes). During QA cycle **develop** branch is fully available for further development, while all bug fixes are made directly to **stable**. Once QA is completed, all **stable** changes are pulled and committed back to **develop**, then it is a responsibility of each developer to merge changes in **develop** into an individual branch. Once **stable** is indeed stable it gets merged to **master**.
-```
-   master    stable    develop   subbranch1  subbranch2
-     :          :          * <------merged
-     :          :          * <-----------------merged
-     :     <UNFROZEN>      :          :           :
-     :          * <-----merged        :           :
-     :        test         :          :           :
-     :      fix bugs       :          :           :
-     :       tested        :          :           :
-     :     <FROZEN>        :          :           :
-     * <-----merged        :          :           :
-             merged------> *          :           :
-                        merged------> *           :
-                        merged------------------> *      
-```
-
-* if we use **develop** for both development and testing, then during QA cycle **develop** is frozen and developers don't commit their changes to **develop** until freeze is cancelled. For a small development team (especially for a single developer working on the project) this is a much simpler and usually a sufficient arrangement. However **develop** needs to be merged to **master** immediately before unfreezing, otherwise we may lose a tested version.
-```
-   master    develop   subbranch1  subbranch2
-     :          * <------merged
-     :          * <-----------------merged
-     :     <FROZEN>        :           :
-     :        test         :           :
-     :      fix bugs       :           :
-     :       tested        :           :
-     * <-----merged        :           :
-           <UNFROZEN>      :           :
-             merged------> *           :
-             merged------------------> *      
-```
 
 ##Sub-develop branches
 
