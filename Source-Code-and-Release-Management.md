@@ -19,11 +19,31 @@ There are at two states of the codebase - **release** and **snapshot**.
 
 ## Actors and roles
 There are following 3 roles involved in the project:
-- release manager
+- release engineer
 - QA engineer
 - developer
 
+### Release Engineer
 
+Role of release engineer includes following chores:
+- maintaining branch **master**
+- creating release tags for **master** commits
+- periodically merging **develop** to **master**
+
+### QA Engineer
+
+Role of QA engineer includes following chores:
+- freezing **develop** before QA cycle starts
+- running QA on **develop** branch
+- report bugs detected while testing **develop**
+- have developers fix bugs in **develop**
+- retest once bug fixes have been pushed to **develop**
+- if needed request rollback of features that failed to work in **develop**
+- request merging **develop** into master
+- run testing in **master**, if needed request fixing bugs there
+- if there were fixes in **master**, merge them to **develop** and retest
+- at the end of cycle unfreeze **develop**
+- 
 
 
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
