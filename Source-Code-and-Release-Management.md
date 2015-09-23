@@ -202,10 +202,27 @@ Without ```git up``` installed, merging down would take following steps (here **
 git checkout develop
 git status
 ```
-This will show if there are any outstanding changes in develop. 
+This will show if there are any outstanding changes in **develop**. 
 ```
 git pull
 ```
+```
+git checkout feature_abc
+git status
+```
+This will show if there are any outstanding changes in **feature_abc**. 
+```
+git pull
+```
+Now if local branches are clean, run following command from branch **feature_abc**:
+```
+git merge develop
+```
+If there are merge conflicts, resolve them. If not, save the merged subbranch to remote.
+```
+git push [origin feature_abc]
+```
+First push to a new remote branch may require all parameters. Afterwards simple ```git push``` will work.
 
 ## A typical behavior pattern for a developer during Sprint cycle
 
