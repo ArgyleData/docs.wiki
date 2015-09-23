@@ -57,15 +57,25 @@ Role of QA engineer includes following chores:
 
 # Proposed Repository structure 
 ```
-  master   <--   develop  [<-- feature_abc]
-                          [<-- feature_xyz]
-                          [<-- inProcess
+  master   <--   develop  [<-- inProcess
                               [<-- user_klm]
                               [<-- user_pqr]
                           ]
+                          [<-- feature_abc
+                              [<-- user_efg]
+                              [<-- user_jkl]
+                          ]
+                          [<-- feature_xyz
+                              [<-- user_tuv]
+                              [<-- user_wxy]
+                          ]                          
 ```
 
-
+Roles of each branch:
+- **master** a branch of deployable versions that belongs to **Release Engineer**.
+- **develop** is a meeting point between developers and QA. During development cycle developers push their changes to this branch. During QA cycle developers should not push anything to **develop** except QA-initiated hotfixes.
+- **inProcess** is a suggested branch for changes that will definitely make into new release. These include enhancements, refactoring and other work that does not add any new significant testing. All unit-tested changes to **inProcess** will be merged to **develop** for a QA cycle. This branch can have subbranches for whatever reasons, most likely to provide private branches for different developers.
+- **feature_xxx** - feature branches for features to add to the product. These features usually require some additional testing. The feature may or may not make it into **develop** depending on testing capacities.
 
 
 # END OF VERIFIED CHANGES
