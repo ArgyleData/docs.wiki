@@ -102,13 +102,13 @@ DEV                 merged------------------> *
 Within this document we will not address creating a new remote repository. All local repositories are clones of existing corresponding repositories in Github. It is convenient to keep all local repositories within some generic local space such as ``` ~/git ``` or ``` ~/source ```. The choice of local repository location is not legislated.
 
 To clone existing Github repository to your machine use ```git clone``` command.
-
 ```
 irving-macpro:git irvingrabin$ pwd
 /Users/irvingrabin/git
 irving-macpro:git irvingrabin$ git clone git@github.com:ArgyleData/ML.git
 Cloning into 'ML'...
 ```
+Once clone is done, a remote repository address gets recorded and is available from now with the name **origin**.
 
 ## Branches management
 
@@ -136,6 +136,18 @@ irving-macpro:extract irvingrabin (develop) $ git checkout master
 Switched to branch 'master'
 Your branch is up-to-date with 'origin/master'.
 irving-macpro:extract irvingrabin (master) $
+```
+
+### Creating a local sub-branch of certain branch
+First, you need to be in a parent branch to create its child. Once you are there, use ```checkout -b``` command.
+
+```
+irving-macpro:extract irvingrabin (master) $ git checkout develop
+Switched to branch 'develop'
+Your branch is up-to-date with 'origin/develop'.
+irving-macpro:extract irvingrabin (develop) $ git checkout -b feature_abc
+Switched to a new branch 'feature_abc'
+irving-macpro:extract irvingrabin (feature_abc) $
 ```
 
 
