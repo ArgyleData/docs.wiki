@@ -224,9 +224,14 @@ git push [origin feature_abc]
 ```
 First push to a new remote branch may require all parameters. Afterwards simple ```git push``` will work.
 
-## A typical behavior pattern for a developer during Sprint cycle
+### Merging up
+Procedure is absolutely identical to merging down. The only difference is that a person working on subdirectory might not be authorized to update a parent directory. Therefore a pull request needs to be sent to an owner of the parent directory so the latter performs the merge.
 
-###Rule 1. Merge down
+
+
+## Rules of conduct for a developer during Sprint cycle
+
+###Rule 1. Merge down before merging up
 
 Every developer should stay in one's branch. It could be **develop**. It could be **feature-abc** or **user-xyz**. If there is more than one developer on a branch then it is a good idea to start a day with merging from the parent branch. 
 ```
