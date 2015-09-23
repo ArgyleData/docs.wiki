@@ -43,7 +43,16 @@ Role of QA engineer includes following chores:
 - run testing in **master**, if needed request fixing bugs there
 - if there were fixes in **master**, merge them to **develop** and retest
 - at the end of cycle unfreeze **develop**
-- 
+
+### Developer
+- during every spring define enhancements (changes not requiring any specific testing except for regression) and features (code changes requiring specific extra testing)
+- maintain subbranches of **develop** as needed for a project
+- by the end of the development cycle push all enhancements to **develop**. Push all completed features into appropriate feature branches (under **develop**). Depending on QA schedule, merge features scheduled for current QA cycle to **develop**.
+- once a QA cycle started, **do not push any new developments** to **develop** branch
+- promptly fix all bugs detected during QA cycle
+- once QA cycle is finished, be ready to fix any possible errors in **master**
+- if there are any errors in **master**, downmerge fixes to **develop**, make sure **develop** is not broken
+- once **develop** is unfrozen downmerge bug fixes to all sub-branches of **develop**
 
 
 It is a good practice to keep **master** branch for stable versions of the code. It is not recommended to put untested code into **master**. Ideally there should be no commits to **master** other than merging and hot fixes.
